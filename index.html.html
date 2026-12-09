@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101014">
+<title>Kink Negotiation Worksheet | Kink Lessons</title>
+<link rel="icon" type="image/png" href="https://kinklesson.com/favicon.png">
+<style>
+:root{color-scheme:dark;--bg:#101014;--panel:#19191f;--panel2:#202027;--line:#35313f;--text:#f3f0f7;--muted:#aaa4b4;--purple:#9b72e8;--purple2:#6f45bb;--red:#dc6384;--green:#77c9a2;--input:#121217}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#292039 0,transparent 55%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:28px 20px 20px;border-bottom:1px solid var(--line);background:#111116d9}
+.wrap{max-width:1180px;margin:auto}header .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-weight:900;letter-spacing:.08em;color:#c7a8ff;font-size:13px}.brand span{color:var(--muted);font-weight:500;letter-spacing:0}
+h1{font-size:clamp(25px,4vw,38px);line-height:1.1;margin:8px 0}.intro{color:var(--muted);max-width:700px;margin:0}
+.actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:10px 14px;border-radius:9px;font-weight:650;cursor:pointer}.btn.primary{background:var(--purple2);border-color:var(--purple2)}.btn.danger{border-color:#713d4d;color:#ffb4c6}.btn:hover{filter:brightness(1.16)}
+main{max-width:1180px;margin:24px auto;padding:0 18px 70px}.notice{background:#211b2b;border:1px solid #4a3866;border-radius:12px;padding:12px 15px;color:#d9c9f3;margin-bottom:18px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:linear-gradient(145deg,#1c1b22,#17171d);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0}.card.full{grid-column:1/-1}
+h2{font-size:17px;margin:0 0 13px;color:#c7a8ff;letter-spacing:.015em}h3{font-size:14px;margin:14px 0 8px;color:#ddd3eb}.sub{font-size:12px;color:var(--muted);margin:-7px 0 12px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.field label,.field>span{display:block;color:var(--muted);font-size:12px;margin-bottom:5px}input[type=text],textarea,select{width:100%;background:var(--input);border:1px solid var(--line);color:var(--text);padding:10px 11px;border-radius:8px;font:inherit}textarea{min-height:82px;resize:vertical}
+.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px}.options.cols3{grid-template-columns:repeat(3,minmax(0,1fr))}.opt{display:flex;gap:8px;align-items:flex-start;color:#e6e1eb;font-size:13px;cursor:pointer}.opt input{accent-color:var(--purple);margin-top:3px;flex:0 0 auto}
+.inline{display:flex;gap:14px;flex-wrap:wrap}.inline .opt{align-items:center}
+hr{border:0;border-top:1px solid var(--line);margin:15px 0}
+.body-layout{display:grid;grid-template-columns:1fr 1fr;gap:18px}.body-side{background:#121218;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}.body-side strong{display:block;color:#d8c4ff;margin-bottom:4px}.body-side svg{width:100%;height:auto;max-height:380px;touch-action:manipulation}
+.body-side svg .sil{fill:#25232e;stroke:#b9a5df;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.hotspot{fill:#8f6bd0;fill-opacity:.17;stroke:#b99aff;stroke-width:1.4;cursor:pointer}.hotspot.selected{fill:#e65c87;fill-opacity:.8;stroke:#ffd3df;stroke-width:2.3}.hotspot:focus{outline:none;stroke:#fff;stroke-width:3}
+.legend{font-size:12px;color:var(--muted);margin:8px 0}.zone-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chip{border:1px solid var(--line);border-radius:20px;padding:5px 9px;font-size:12px;color:#e9dfff;background:#292334}
+.savebar{position:sticky;bottom:0;background:#111116ed;border-top:1px solid var(--line);padding:12px 18px;z-index:5;backdrop-filter:blur(12px)}.savebar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.status{font-size:12px;color:var(--green)}
+.saved{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}.saved select{max-width:360px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:24px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.card.full{grid-column:auto}.body-layout{grid-template-columns:1fr 1fr}.options.cols3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){main{padding:0 10px 55px}.card{padding:14px}.body-layout{grid-template-columns:1fr 1fr;gap:8px}.body-side{padding:6px}.fields,.options{grid-template-columns:1fr}.actions .btn{padding:9px 10px;font-size:12px}}
+@media print{
+:root{color-scheme:light}body{background:#fff!important;color:#111!important;font-size:11px}header{background:#fff;border-bottom:2px solid #333;padding:12px 0}.brand,h2{color:#4d2a83!important}h1{font-size:24px;color:#111}.intro,.sub,.legend,footer,.notice,.savebar,.actions,.saved{display:none!important}main{margin:10px auto;padding:0}.grid{gap:8px}.card{background:#fff!important;color:#111!important;border:1px solid #999;padding:10px;break-inside:avoid}.card.full{grid-column:1/-1}h2{font-size:14px;margin-bottom:7px}h3{color:#333;margin:8px 0 4px}.opt{color:#111;font-size:10px}.field label,.field>span{color:#444}input[type=text],textarea,select{background:#fff!important;color:#111!important;border:0;border-bottom:1px solid #999;border-radius:0;padding:3px 0}textarea{min-height:40px}.body-side{background:#fff;border-color:#aaa}.body-side strong{color:#333}.body-side svg .sil{fill:#eee;stroke:#333}.hotspot{fill:#ddd;stroke:#555}.hotspot.selected{fill:#333;stroke:#000}.chip{color:#111;background:#eee;border-color:#888}.body-side svg{max-height:240px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div><div class="brand"><a href="https://kinklessons.com">KINK LESSONS</a> <span>/ NEGOTIATION TOOL</span></div><h1>Negotiation Worksheet</h1><p class="intro">A shared space to discuss interests, boundaries, limits, communication, and care before play.</p></div>
+ <div class="actions"><button class="btn" id="printBtn">Print</button><button class="btn" id="exportBtn">Export JSON</button><button class="btn primary" id="saveBtn">Save negotiation</button></div>
+</div></header>
+<main>
+<div class="notice">Use this worksheet as a conversation aid, not a substitute for an ongoing conversation. You can leave anything blank, revise answers at any time, and agree on a pause or stop signal before play. Your entries are stored in this browser on this device.</div>
+<div class="grid">
+<section class="card">
+<h2>About this negotiation</h2>
+<div class="fields">
+<div class="field"><label for="title">Negotiation name</label><input id="title" type="text" placeholder="e.g. Scene with Alex"></div>
+<div class="field"><label for="date">Date</label><input id="date" type="text" placeholder="Date / session"></div>
+<div class="field"><label for="person1">Participant / name</label><input id="person1" type="text"></div>
+<div class="field"><label for="person2">Partner / name</label><input id="person2" type="text"></div>
+</div>
+<hr><h3>I am a…</h3><div class="inline options" data-group="role">
+<label class="opt"><input type="checkbox">Top</label><label class="opt"><input type="checkbox">Bottom</label><label class="opt"><input type="checkbox">Switch</label>
+</div>
+<h3>How I want to feel</h3><div class="options" data-group="feel">
+<label class="opt"><input type="checkbox">Dominant</label><label class="opt"><input type="checkbox">Submissive</label><label class="opt"><input type="checkbox">Sadistic</label><label class="opt"><input type="checkbox">Masochistic</label><label class="opt"><input type="checkbox">Romantic</label><label class="opt"><input type="checkbox">Platonic</label><label class="opt"><input type="checkbox">Serious</label><label class="opt"><input type="checkbox">Playful</label><label class="opt"><input type="checkbox">Energetic</label><label class="opt"><input type="checkbox">Peaceful</label><label class="opt"><input type="checkbox">Beautiful</label><label class="opt"><input type="checkbox">Overwhelmed</label><label class="opt"><input type="checkbox">Cathartic</label><label class="opt"><input type="checkbox">Degraded</label><label class="opt"><input type="checkbox">Erotic</label>
+</div>
+<h3>How I want to be addressed</h3><div class="options" data-group="addressed">
+<label class="opt"><input type="checkbox">Mx</label><label class="opt"><input type="checkbox">Lord</label><label class="opt"><input type="checkbox">Professor</label><label class="opt"><input type="checkbox">Mrs</label><label class="opt"><input type="checkbox">Madame</label><label class="opt"><input type="checkbox">Baby girl</label><label class="opt"><input type="checkbox">Sir</label><label class="opt"><input type="checkbox">Master</label><label class="opt"><input type="checkbox">Baby boy</label><label class="opt"><input type="checkbox">Dr</label><label class="opt"><input type="checkbox">Daddy</label><label class="opt"><input type="checkbox">Little girl</label><label class="opt"><input type="checkbox">Ma’am</label><label class="opt"><input type="checkbox">Mommy</label><label class="opt"><input type="checkbox">Little boy</label>
+</div>
+<div class="field" style="margin-top:8px"><label>Other names / titles</label><input type="text"></div>
+</section>
+<section class="card">
+<h2>Communication & safety</h2>
+<h3>Safe words</h3><div class="inline options" data-group="safewords">
+<label class="opt"><input type="checkbox">Red / Yellow / Green</label><label class="opt"><input type="checkbox">Other</label>
+</div><div class="field"><label>Other safe word(s) / signals</label><input type="text"></div>
+<h3>Non-verbal cues</h3><div class="fields"><div class="field"><label>Pause / slow down</label><input type="text"></div><div class="field"><label>Stop</label><input type="text"></div><div class="field"><label>Other cue</label><input type="text"></div></div>
+<h3>Limits</h3><div class="field"><label>Hard limits</label><textarea></textarea></div><div class="field"><label>Soft limits / conditions</label><textarea></textarea></div>
+<h3>Marks</h3><div class="options" data-group="marks"><label class="opt"><input type="checkbox">Day+</label><label class="opt"><input type="checkbox">Week+</label><label class="opt"><input type="checkbox">Month+</label><label class="opt"><input type="checkbox">Forever</label><label class="opt"><input type="checkbox">Anywhere</label><label class="opt"><input type="checkbox">Under clothes</label><label class="opt"><input type="checkbox">Hickey</label><label class="opt"><input type="checkbox">None</label></div><div class="field"><label>Notes / placement / visibility</label><input type="text"></div>
+</section>
+<section class="card">
+<h2>How I want to be dressed</h2><div class="options" data-group="dress"><label class="opt"><input type="checkbox">Clothes</label><label class="opt"><input type="checkbox">Naked</label><label class="opt"><input type="checkbox">Blindfold</label><label class="opt"><input type="checkbox">Cuffs</label><label class="opt"><input type="checkbox">Collar / lead</label><label class="opt"><input type="checkbox">Rope</label><label class="opt"><input type="checkbox">Spread-eagle bar</label><label class="opt"><input type="checkbox">Hood</label><label class="opt"><input type="checkbox">Other</label></div><div class="field" style="margin-top:10px"><label>Other clothing preferences</label><input type="text"></div>
+</section>
+<section class="card">
+<h2>Bondage</h2><div class="options" data-group="bondage"><label class="opt"><input type="checkbox">Decorative</label><label class="opt"><input type="checkbox">Cages</label><label class="opt"><input type="checkbox">Restrictive</label><label class="opt"><input type="checkbox">Hoods</label><label class="opt"><input type="checkbox">Collar / lead</label><label class="opt"><input type="checkbox">Gags</label><label class="opt"><input type="checkbox">Blindfolds</label><label class="opt"><input type="checkbox">Cuffs</label><label class="opt"><input type="checkbox">Spreader bar</label><label class="opt"><input type="checkbox">Rope</label><label class="opt"><input type="checkbox">Plastic wrap</label><label class="opt"><input type="checkbox">Hogtie</label></div><div class="field" style="margin-top:10px"><label>Other / details</label><textarea></textarea></div>
+</section>
+<section class="card">
+<h2>Impact</h2><div class="options" data-group="impact"><label class="opt"><input type="checkbox">Light</label><label class="opt"><input type="checkbox">Canes</label><label class="opt"><input type="checkbox">Heavy</label><label class="opt"><input type="checkbox">Whips</label><label class="opt"><input type="checkbox">Stingy</label><label class="opt"><input type="checkbox">Paddles</label><label class="opt"><input type="checkbox">Thuddy</label><label class="opt"><input type="checkbox">Floggers</label><label class="opt"><input type="checkbox">Spanking</label></div><div class="field" style="margin-top:10px"><label>Other / details / intensity</label><textarea></textarea></div>
+</section>
+<section class="card">
+<h2>Sensations</h2><div class="options" data-group="sensations"><label class="opt"><input type="checkbox">Scratching</label><label class="opt"><input type="checkbox">Biting</label><label class="opt"><input type="checkbox">Tickling</label><label class="opt"><input type="checkbox">Wax</label><label class="opt"><input type="checkbox">Pressure points</label><label class="opt"><input type="checkbox">Licking</label><label class="opt"><input type="checkbox">Electricity</label><label class="opt"><input type="checkbox">Hair pull</label><label class="opt"><input type="checkbox">Violet wand</label><label class="opt"><input type="checkbox">Sharps</label><label class="opt"><input type="checkbox">Mind fucks</label><label class="opt"><input type="checkbox">Cutting</label><label class="opt"><input type="checkbox">Deprivation</label><label class="opt"><input type="checkbox">Edge play</label></div><div class="field" style="margin-top:10px"><label>Other / details</label><input type="text"></div>
+</section>
+<section class="card">
+<h2>Intimacy / sex</h2><div class="options" data-group="intimacy"><label class="opt"><input type="checkbox">Cuddling</label><label class="opt"><input type="checkbox">Oral</label><label class="opt"><input type="checkbox">Kissing</label><label class="opt"><input type="checkbox">Fondling</label><label class="opt"><input type="checkbox">Dirty talk</label><label class="opt"><input type="checkbox">Penile</label><label class="opt"><input type="checkbox">Hand on genitals</label><label class="opt"><input type="checkbox">Vaginal</label><label class="opt"><input type="checkbox">Light petting</label><label class="opt"><input type="checkbox">Fingers</label><label class="opt"><input type="checkbox">Heavy petting</label><label class="opt"><input type="checkbox">Anal</label></div><div class="field" style="margin-top:10px"><label>Other / details / conditions</label><textarea></textarea></div>
+</section>
+<section class="card">
+<h2>Insults / language</h2><div class="options cols3" data-group="insults"><label class="opt"><input type="checkbox">Slut</label><label class="opt"><input type="checkbox">Bitch</label><label class="opt"><input type="checkbox">Stupid</label><label class="opt"><input type="checkbox">Fucktoy</label><label class="opt"><input type="checkbox">Slave</label><label class="opt"><input type="checkbox">Dummy</label><label class="opt"><input type="checkbox">Whore</label><label class="opt"><input type="checkbox">Skank</label><label class="opt"><input type="checkbox">Slurs</label><label class="opt"><input type="checkbox">Cumslut</label><label class="opt"><input type="checkbox">Pig</label><label class="opt"><input type="checkbox">Idiot</label><label class="opt"><input type="checkbox">Crybaby</label><label class="opt"><input type="checkbox">3 hole slut</label><label class="opt"><input type="checkbox">Slurs</label><label class="opt"><input type="checkbox">Genital size</label></div><div class="field" style="margin-top:10px"><label>Words to avoid / other preferences</label><input type="text"></div>
+</section>
+<section class="card">
+<h2>Aftercare</h2><div class="options" data-group="aftercare"><label class="opt"><input type="checkbox">0–5 mins</label><label class="opt"><input type="checkbox">5–15 mins</label><label class="opt"><input type="checkbox">15–60+ mins</label><label class="opt"><input type="checkbox">Check in tomorrow</label><label class="opt"><input type="checkbox">Socialization</label><label class="opt"><input type="checkbox">Water</label><label class="opt"><input type="checkbox">Cuddles</label><label class="opt"><input type="checkbox">Alone time</label><label class="opt"><input type="checkbox">Conversation</label></div>
+<div class="fields" style="margin-top:10px"><div class="field"><label>Snacks / food</label><input type="text"></div><div class="field"><label>Drinks</label><input type="text"></div><div class="field"><label>Other</label><input type="text"></div><div class="field"><label>Check-in plan / timing</label><input type="text"></div></div>
+</section>
+<section class="card full">
+<h2>No-touch body map</h2><p class="sub">Tap or click a highlighted area to mark it as off-limits for touch. Select it again to remove the mark. You can also use the area list below.</p>
+<div class="body-layout">
+<div class="body-side"><strong>Front</strong>
+<svg viewBox="0 0 220 390" role="group" aria-label="Front body map">
+<g class="sil"><circle cx="110" cy="34" r="22"/><path d="M91 60 Q110 52 129 60 L145 78 L151 155 L138 164 L133 111 L132 190 L143 345 Q145 358 132 358 L119 235 L110 198 L101 235 L88 358 Q75 360 77 345 L88 190 L87 111 L82 164 L69 155 L75 78 Z"/><path d="M76 80 L48 174 L56 180 L86 119 M144 80 L172 174 L164 180 L134 119"/></g>
+<g id="frontZones">
+<circle class="hotspot" data-zone="Head / face" cx="110" cy="34" r="20"/><ellipse class="hotspot" data-zone="Neck" cx="110" cy="62" rx="13" ry="8"/><ellipse class="hotspot" data-zone="Chest" cx="110" cy="105" rx="31" ry="22"/><ellipse class="hotspot" data-zone="Stomach / abdomen" cx="110" cy="151" rx="25" ry="22"/><ellipse class="hotspot" data-zone="Genitals" cx="110" cy="190" rx="17" ry="14"/><ellipse class="hotspot" data-zone="Left arm" cx="64" cy="128" rx="11" ry="42" transform="rotate(18 64 128)"/><ellipse class="hotspot" data-zone="Right arm" cx="156" cy="128" rx="11" ry="42" transform="rotate(-18 156 128)"/><ellipse class="hotspot" data-zone="Left hand" cx="51" cy="179" rx="10" ry="12"/><ellipse class="hotspot" data-zone="Right hand" cx="169" cy="179" rx="10" ry="12"/><ellipse class="hotspot" data-zone="Left thigh" cx="94" cy="253" rx="14" ry="47"/><ellipse class="hotspot" data-zone="Right thigh" cx="126" cy="253" rx="14" ry="47"/><ellipse class="hotspot" data-zone="Left knee" cx="91" cy="307" rx="11" ry="12"/><ellipse class="hotspot" data-zone="Right knee" cx="129" cy="307" rx="11" ry="12"/><ellipse class="hotspot" data-zone="Left foot" cx="83" cy="365" rx="14" ry="8"/><ellipse class="hotspot" data-zone="Right foot" cx="137" cy="365" rx="14" ry="8"/>
+</g></svg></div>
+<div class="body-side"><strong>Back</strong>
+<svg viewBox="0 0 220 390" role="group" aria-label="Back body map">
+<g class="sil"><circle cx="110" cy="34" r="22"/><path d="M91 60 Q110 52 129 60 L145 78 L151 155 L138 164 L133 111 L132 190 L143 345 Q145 358 132 358 L119 235 L110 198 L101 235 L88 358 Q75 360 77 345 L88 190 L87 111 L82 164 L69 155 L75 78 Z"/><path d="M76 80 L48 174 L56 180 L86 119 M144 80 L172 174 L164 180 L134 119"/></g>
+<g id="backZones">
+<circle class="hotspot" data-zone="Back of head" cx="110" cy="34" r="20"/><ellipse class="hotspot" data-zone="Back of neck" cx="110" cy="62" rx="13" ry="8"/><ellipse class="hotspot" data-zone="Upper back / shoulders" cx="110" cy="99" rx="33" ry="24"/><ellipse class="hotspot" data-zone="Lower back" cx="110" cy="151" rx="25" ry="23"/><ellipse class="hotspot" data-zone="Buttocks" cx="110" cy="191" rx="28" ry="17"/><ellipse class="hotspot" data-zone="Left arm (back)" cx="64" cy="128" rx="11" ry="42" transform="rotate(18 64 128)"/><ellipse class="hotspot" data-zone="Right arm (back)" cx="156" cy="128" rx="11" ry="42" transform="rotate(-18 156 128)"/><ellipse class="hotspot" data-zone="Left hand (back)" cx="51" cy="179" rx="10" ry="12"/><ellipse class="hotspot" data-zone="Right hand (back)" cx="169" cy="179" rx="10" ry="12"/><ellipse class="hotspot" data-zone="Left thigh (back)" cx="94" cy="253" rx="14" ry="47"/><ellipse class="hotspot" data-zone="Right thigh (back)" cx="126" cy="253" rx="14" ry="47"/><ellipse class="hotspot" data-zone="Left calf" cx="91" cy="316" rx="11" ry="34"/><ellipse class="hotspot" data-zone="Right calf" cx="129" cy="316" rx="11" ry="34"/><ellipse class="hotspot" data-zone="Left foot (back)" cx="83" cy="365" rx="14" ry="8"/><ellipse class="hotspot" data-zone="Right foot (back)" cx="137" cy="365" rx="14" ry="8"/>
+</g></svg></div>
+</div>
+<div class="legend">Pink areas are marked no-touch. The list updates as you select areas.</div>
+<div class="zone-list" id="zoneList"><span class="sub">No areas selected.</span></div>
+<div class="field" style="margin-top:12px"><label>Additional no-touch areas, exceptions, or context</label><textarea></textarea></div>
+</section>
+<section class="card">
+<h2>Barriers & protection</h2><div class="options" data-group="barriers"><label class="opt"><input type="checkbox">Condoms</label><label class="opt"><input type="checkbox">Gloves</label><label class="opt"><input type="checkbox">Dental dams</label><label class="opt"><input type="checkbox">Other</label></div><div class="field" style="margin-top:10px"><label>Other / specific requirements</label><input type="text"></div>
+</section>
+<section class="card">
+<h2>Other important information</h2><div class="field"><label>Accessibility, health considerations, triggers, injuries, or other context you choose to share</label><textarea></textarea></div><div class="field"><label>Anything else to discuss before play?</label><textarea></textarea></div>
+</section>
+<section class="card full">
+<h2>Agreement & review</h2>
+<div class="fields"><div class="field"><label>What are we agreeing to for this session?</label><textarea></textarea></div><div class="field"><label>What would make us pause, change course, or stop?</label><textarea></textarea></div></div>
+<div class="inline" style="margin-top:10px"><label class="opt"><input type="checkbox">We discussed how to pause / stop.</label><label class="opt"><input type="checkbox">We discussed aftercare.</label><label class="opt"><input type="checkbox">We understand consent can be changed or withdrawn.</label></div>
+<div class="fields" style="margin-top:12px"><div class="field"><label>Participant confirmation / initials</label><input type="text"></div><div class="field"><label>Partner confirmation / initials</label><input type="text"></div></div>
+</section>
+</div>
+<div class="saved"><label for="savedSelect" class="sub">Previously saved negotiations</label><select id="savedSelect"><option value="">Choose a saved negotiation…</option></select><button class="btn" id="loadBtn">Load</button><button class="btn danger" id="deleteBtn">Delete saved</button></div>
+</main>
+<div class="savebar"><div class="wrap"><span class="status" id="status">Autosave is on for this browser.</span><div class="actions"><button class="btn" id="clearBtn">Clear form</button><button class="btn primary" id="saveBottom">Save negotiation</button></div></div></div>
+<footer>Kink Lessons · Negotiation is an ongoing conversation. Check in, communicate, and revisit agreements as needed.</footer>
+     <p>
+      <a href="https://kinklessons.com/about.html">About the Site</a> ·
+      <a href="https://kinklessons.com/privacy.html">Privacy Policy</a> ·
+      <a href="https://kinklessons.com/terms.html">Terms</a> ·
+      <a href="https://kinklessons.com/2257.html">2257</a>
+    </p>
+<script>
+const STORAGE_KEY='kinklessons-negotiations-v1';
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+function controls(){return $$('input,textarea,select').filter(x=>x.id!=='savedSelect')}
+function collect(){let data={version:1,updated:new Date().toISOString(),zones:[...selectedZones],fields:{}};controls().forEach((el,i)=>{let key=el.id||'field_'+i;data.fields[key]=el.type==='checkbox'?el.checked:el.value});return data}
+function apply(data){if(!data)return;controls().forEach((el,i)=>{let key=el.id||'field_'+i;if(Object.prototype.hasOwnProperty.call(data.fields||{},key)){if(el.type==='checkbox')el.checked=!!data.fields[key];else el.value=data.fields[key]}});selectedZones=new Set(data.zones||[]);syncZones();$('#status').textContent='Loaded saved negotiation.'}
+let selectedZones=new Set(),timer;
+function syncZones(){ $$('.hotspot').forEach(el=>el.classList.toggle('selected',selectedZones.has(el.dataset.zone)));let list=$('#zoneList');list.innerHTML='';if(!selectedZones.size){list.innerHTML='<span class="sub">No areas selected.</span>';return}selectedZones.forEach(z=>{let b=document.createElement('span');b.className='chip';b.textContent=z;list.appendChild(b)})}
+$$('.hotspot').forEach(el=>{el.setAttribute('tabindex','0');el.setAttribute('role','checkbox');el.setAttribute('aria-checked','false');const toggle=()=>{let z=el.dataset.zone;selectedZones.has(z)?selectedZones.delete(z):selectedZones.add(z);syncZones();autosave()};el.addEventListener('click',toggle);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}})});
+function autosave(){clearTimeout(timer);timer=setTimeout(()=>{localStorage.setItem('kinklessons-negotiation-draft',JSON.stringify(collect()));$('#status').textContent='Draft saved on this device.'},250)}
+controls().forEach(el=>el.addEventListener('input',autosave));controls().forEach(el=>el.addEventListener('change',autosave));
+function getSaved(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]')}catch{return []}}
+function refreshSaved(){let sel=$('#savedSelect'),old=sel.value;sel.innerHTML='<option value="">Choose a saved negotiation…</option>';getSaved().forEach((x,i)=>{let o=document.createElement('option');o.value=i;o.textContent=(x.name||'Untitled negotiation')+' · '+new Date(x.updated).toLocaleString();sel.appendChild(o)});if(old!=='')sel.value=old}
+function save(){let d=collect();d.name=$('#title').value.trim()||'Untitled negotiation';let arr=getSaved();let id=prompt('Name this saved negotiation:',d.name);if(id===null)return;d.name=id.trim()||d.name;d.updated=new Date().toISOString();arr.unshift(d);localStorage.setItem(STORAGE_KEY,JSON.stringify(arr.slice(0,50)));localStorage.setItem('kinklessons-negotiation-draft',JSON.stringify(d));refreshSaved();$('#status').textContent='Saved on this device: '+d.name}
+$('#saveBtn').onclick=save;$('#saveBottom').onclick=save;$('#printBtn').onclick=()=>window.print();
+$('#loadBtn').onclick=()=>{let i=$('#savedSelect').value;if(i==='')return;apply(getSaved()[Number(i)])};
+$('#deleteBtn').onclick=()=>{let i=$('#savedSelect').value;if(i==='')return;if(!confirm('Delete this saved negotiation from this browser?'))return;let a=getSaved();a.splice(Number(i),1);localStorage.setItem(STORAGE_KEY,JSON.stringify(a));refreshSaved();$('#status').textContent='Saved negotiation deleted.'};
+$('#clearBtn').onclick=()=>{if(!confirm('Clear the current form? This does not delete separately saved negotiations.'))return;controls().forEach(el=>{if(el.type==='checkbox')el.checked=false;else el.value=''});selectedZones.clear();syncZones();autosave()};
+$('#exportBtn').onclick=()=>{let blob=new Blob([JSON.stringify(collect(),null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='kink-negotiation.json';a.click();URL.revokeObjectURL(url)};
+refreshSaved();try{let d=JSON.parse(localStorage.getItem('kinklessons-negotiation-draft')||'null');if(d)apply(d)}catch{}
+</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9900db7a9ae548f6a1e99f59dda28e1f"}'></script><!-- End Cloudflare Web Analytics --> 
+</body></html>
